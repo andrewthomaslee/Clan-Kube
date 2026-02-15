@@ -1,13 +1,16 @@
 {
   "machines": {
-    "hel-m-0": {
-      "installedAt": 1764428717
+    "mng-0": {
+      "installedAt": 1771033772
     },
-    "hel-m-1": {
-      "installedAt": 1764429538
+    "wrk-0": {
+      "installedAt": 1771034775
     },
-    "hel-m-2": {
-      "installedAt": 1764429775
+    "proxy": {
+      "installedAt": 1771031241
+    },
+    "docker": {
+      "installedAt": 1771034464
     }
   }
 }

@@ -1,0 +1,57 @@
+{
+  "env": "prod",
+  "email": "andrew@netsam.com",
+  "ssh_public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOb4q9LWJR54SzRkfmsA5KWA5/SDEG853oFC8TVilCW/",
+  "meta": {
+    "domain": "netsam.com",
+    "name": "industrial-host"
+  },
+  "kubernetes": {
+    "cluster-cidr": {
+      "IPv4": "10.42.0.0/16",
+      "IPv6": "fd42::/56"
+    },
+    "service-cidr": {
+      "IPv4": "10.43.0.0/16",
+      "IPv6": "fd43::/112"
+    }
+  },
+  "networking": {
+    "public": {
+      "interface": "enp1s0",
+      "IPv6": {
+        "proxy": "<redacted>",
+        "mng-0": "<redacted>",
+        "wrk-0": "<redacted>",
+        "docker": "<redacted>"
+      }
+    },
+    "private": {
+      "interface": "enp7s0",
+      "range": "10.0.0.0/16",
+      "IPv4": {
+        "proxy": "10.0.0.2",
+        "mng-0": "10.0.0.3",
+        "wrk-0": "10.0.0.4",
+        "docker": "10.0.0.5"
+      }
+    },
+    "tailscale": {
+      "tailnet": "armadillo-frog.ts.net"
+    }
+  },
+  "storage": {
+    "storagebox": {
+      "user": "<redacted>",
+      "hostname": "<redacted>.your-storagebox.de",
+      "port": 23
+    },
+    "s3": {
+      "bucket": "<redacted>",
+      "host": "<redacted>.your-objectstorage.com"
+    }
+  },
+  "sops": {
+    "age_public_key": "age12eyvv9wlu884dadeqac9mcttqhjxf8d2cn4x5ks8uczqvf86q9jqn7jmec"
+  }
+}

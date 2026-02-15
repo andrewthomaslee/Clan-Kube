@@ -1,3 +1,0 @@
-{...}: {
-  imports = [./cilium.nix];
-}
